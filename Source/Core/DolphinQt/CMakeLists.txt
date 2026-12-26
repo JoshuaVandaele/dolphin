@@ -3,10 +3,10 @@ set(CMAKE_AUTORCC ON)
 
 set(USE_SYSTEM_QT6 "${USE_SYSTEM_LIBS}" CACHE STRING "Use system Qt 6. ON/OFF/AUTO.")
 
-set(QT_HASH_x64 "1d235efda4e4ee4ec412b1373ae132bf560330c06f60bd1ccff4ee122d521e93")
-set(QT_HASH_ARM64 "6ce2704eacce8a5bb39d81b36f8821e77ddd83955f8d07a42abd6ba976de426c")
-set(QT_REPO "https://github.com/dolphin-emu/ext-win-qt")
-set(QT_TAG v6.8.3)
+set(QT_HASH_x64 "0ea8fa247db23d7a19e3269a9a610388e4580834cef264b1193d1fc582ec15cd")
+set(QT_HASH_ARM64 "11c34963d3d3210336e5039fb49a0bd3e75ab9203835312e0330cae9ff60f86c")
+set(QT_REPO "https://github.com/JoshuaVandaele/ext-win-qt")
+set(QT_TAG test2-6.12.1)
 
 function(fetch_qt ARCH)
   if(NOT DEFINED QT_HASH_${ARCH})
